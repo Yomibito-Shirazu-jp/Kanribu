@@ -1,0 +1,5 @@
+{
+  "name": "Kanribu",
+  "description": "バラバラのExcel、まとめます。面倒な設定なしで、Excelをぶち込むだけで自動集計。",
+  "requestFramePermissions": []
+}
